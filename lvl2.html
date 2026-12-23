@@ -1,15 +1,22 @@
 <!DOCTYPE html>
 <html>
 <head>
-  <title>Level 2 - You Escaped!</title>
+  <title>Level 2 - Inspect Escape</title>
 </head>
-<body style="background-color: #0d0d0d; color: #ffd700; font-family: monospace; text-align: center; padding-top: 120px;">
+<body style="background-color: #0d0d0d; color: #00ffff; font-family: monospace; text-align: center; padding-top: 120px;">
 
-  <h1>LEVEL 2: YOU WIN!</h1>
-  <p>You found the hidden comment and escaped the room.</p>
-  <p>Game over — thanks for playing!</p>
+  <h1>LEVEL 2</h1>
+  <p>You made it past the first door, but this room has no comments.</p>
+  <p>Check the <strong>Console</strong> tab in DevTools to hear what the room is whispering.</p>
 
-  <!-- CONGRATS: You officially beat the game. There are no more levels! -->
+  <script>
+    console.log("%cSECRET WHISPER: You found the Console! Type 'unlockLevel3()' right here and press Enter to open the final door.", "color: #00ffff; font-size: 16px;");
+
+    function unlockLevel3() {
+      window.location.href = "level3.html";
+      return "Unlocking Level 3...";
+    }
+  </script>
 
 </body>
 </html>
