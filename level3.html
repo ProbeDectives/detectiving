@@ -1,13 +1,40 @@
 <!DOCTYPE html>
 <html>
 <head>
-  <title>Hidden Game lvl final</title>
+  <title>Level 3 - Inspect Escape</title>
 </head>
-<body style="background-color: #0d0d0d; color: #ffd700; font-family: monospace; text-align: center; padding-top: 120px;">
+<body style="background-color: #0d0d0d; color: #ff00ff; font-family: monospace; text-align: center; padding-top: 100px;">
 
-  <h1>LEVEL 3: YOU BEAT THE GAME!</h1>
-  <p>youre done. for now...</p>
-  <p>Congratulations — thanks for playing!</p>
+  <h1>LEVEL 3</h1>
+  <p>The console has gone quiet, and the source is empty.</p>
+  <p>Search this site's stored <strong>Cookies</strong> in DevTools to uncover the vault key.</p>
+
+  <br>
+
+  <input type="text" id="cookieInput" placeholder="Enter vault key..." style="padding: 12px; font-size: 16px; font-family: monospace; background: #1a1a1a; color: #ff00ff; border: 2px solid #ff00ff; text-align: center;">
+  <button onclick="checkCookie()" style="padding: 12px 24px; font-size: 16px; font-family: monospace; background: #ff00ff; color: #0d0d0d; font-weight: bold; border: none; cursor: pointer;">UNLOCK</button>
+
+  <p id="message" style="color: #ff4444; margin-top: 20px;"></p>
+
+  <script>
+    const vaultKey = "OMEGA-" + Math.floor(100 + Math.random() * 900);
+    document.cookie = "SECRET_VAULT_KEY=" + vaultKey + "; path=/";
+
+    function checkCookie() {
+      const userGuess = document.getElementById("cookieInput").value.trim();
+      if (userGuess === vaultKey) {
+        window.location.href = "level4.html";
+      } else {
+        document.getElementById("message").innerText = "ACCESS DENIED — Check your browser cookies!";
+      }
+    }
+
+    document.getElementById("cookieInput").addEventListener("keypress", function(event) {
+      if (event.key === "Enter") {
+        checkCookie();
+      }
+    });
+  </script>
 
 </body>
 </html>
