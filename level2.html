@@ -1,11 +1,11 @@
 <!DOCTYPE html>
 <html>
 <head>
-  <title><strong>WELCOME TO LEVEL 2</strong></title>
+  <title>WELCOME TO LEVEL 2</title>
 </head>
 <body style="background-color: #0d0d0d; color: #00ffff; font-family: monospace; text-align: center; padding-top: 100px;">
 
-  <h1>LEVEL 2</h1>
+  <h1>WELCOME TO LEVEL 2</h1>
   <p>This door requires a 4-digit security code.</p>
   <p>Have fun!</p>
 
@@ -17,7 +17,6 @@
   <p id="message" style="color: #ff4444; margin-top: 20px;"></p>
 
   <script>
-    // Generates a random 4-digit number between 1000 and 9999 for each player
     const secretCode = Math.floor(1000 + Math.random() * 9000).toString();
 
     console.log("%c🔑 INTERCEPTED PASSCODE: " + secretCode, "color: #00ffff; font-size: 20px; font-weight: bold; background: #1a1a1a; padding: 10px; border: 1px solid #00ffff;");
@@ -31,7 +30,6 @@
       }
     }
 
-    // Bonus: Allows players to press the Enter key instead of clicking UNLOCK
     document.getElementById("codeInput").addEventListener("keypress", function(event) {
       if (event.key === "Enter") {
         checkCode();
