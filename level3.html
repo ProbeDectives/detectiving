@@ -1,18 +1,24 @@
 <!DOCTYPE html>
 <html>
 <head>
-  <title>Hidden Game level 3</title>
+  <title>Level 3 - Inspect Escape</title>
+  <style>
+    ::placeholder {
+      color: #FF0022;
+      opacity: 0.6;
+    }
+  </style>
 </head>
 <body style="background-color: #0d0d0d; color: #FF0022; font-family: monospace; text-align: center; padding-top: 100px;">
 
   <h1>LEVEL 3</h1>
   <p>You know what's tasty? Cookies. Cookies are tasty.</p>
-  <p>Chocolate chip, oatmeal raisin, molasses, http cookie, snickerdoodle, peanut butter</p>
-  <p>you know, all the good kinds</p>
+  <p>Chocolate chip, oatmeal raisin, molasses, http cookies, snickerdoodle, peanut butter...</p>
+  <p>You know, all the good kinds.</p>
   <br>
 
-  <input type="text" id="cookieInput" placeholder="Enter vault key..." style="padding: 12px; font-size: 16px; font-family: monospace; background: #FF0022; color: #FF0022; border: 2px solid #FF0022; text-align: center;">
-  <button onclick="checkCookie()" style="padding: 12px 24px; font-size: 16px; font-family: monospace; background: #FF0022; color: #0d0d0d; font-weight: bold; border: none; cursor: pointer;">UNLOCK</button>
+  <input type="text" id="cookieInput" placeholder="Enter vault key..." style="padding: 12px; font-size: 16px; font-family: monospace; background-color: #000000; color: #FF0022; border: 2px solid #FF0022; outline: none; text-align: center;">
+  <button onclick="checkCookie()" style="padding: 12px 24px; font-size: 16px; font-family: monospace; background-color: #FF0022; color: #000000; font-weight: bold; border: 2px solid #FF0022; cursor: pointer;">UNLOCK</button>
 
   <p id="message" style="color: #FF0022; margin-top: 20px;"></p>
 
