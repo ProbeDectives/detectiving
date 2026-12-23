@@ -6,10 +6,19 @@
 <body style="background-color: #0d0d0d; color: #00ff00; font-family: monospace; text-align: center; padding-top: 120px;">
 
   <h1>LEVEL 1</h1>
-  <p>The door is locked. There is no button to click.</p>
-  <p>Look beneath the surface to find your way out.</p>
+  <p>Nice try.</p>
+  <p>You don't get any hints from me.</p>
 
-  <!-- wow. you arent too bright are you? took you a sec. [if not longer] add this to the search bar "/level2.html" -->
+  <!-- SECRET CLUE: Nice job checking the raw source! Add "level2.html" to the end of the URL in your browser bar to reach Level 2. -->
+
+  <script>
+    const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_COMMENT);
+    const comments = [];
+    while (walker.nextNode()) {
+      comments.push(walker.currentNode);
+    }
+    comments.forEach(comment => comment.remove());
+  </script>
 
 </body>
 </html>
